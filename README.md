@@ -1,8 +1,8 @@
 ### Hi, I'm Simon 👋
 
-Platform Engineer in Freiburg, Germany. I build cloud and Kubernetes platforms for a financial software provider in a regulated banking environment.
+Platform Engineer in Freiburg, Germany. I automate infrastructure at a FinTech software provider.
 
-**Day to day:** Google Cloud · Terraform · Ansible/AWX · Kubernetes (GKE, Talos) · ArgoCD · GitLab CI/CD · Keycloak · Traefik · Python
+**Day to day:** Ansible/AWX · Docker · Terraform · Kubernetes (GKE) · ArgoCD · GitLab CI/CD · Google Cloud · Keycloak · Traefik · Python
 
 #### 🔧 Open source contributions
 
